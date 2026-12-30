@@ -125,7 +125,7 @@ flowchart TB
 
     subgraph agentRuntime["AI AGENT RUNTIME"]
         model["Ollama Model / Model Adapter"]
-        call["Proposed Tool Call"]
+        toolCall["Proposed Tool Call"]
         registry["Tool Registry: Schema & Normalization"]
     end
 
@@ -148,8 +148,8 @@ flowchart TB
 
     task --> model
     source --> model
-    model --> call
-    call --> registry
+    model --> toolCall
+    toolCall --> registry
     registry --> policyEngine
     registry --> analyzer
     policy --> policyEngine
@@ -506,7 +506,7 @@ agentguard/
 
 พบ Bug หรือข้อจำกัดของงานวิจัย? สามารถเปิด Issue พร้อมขั้นตอนทำซ้ำ, Environment, Commit SHA, หลักฐานการทดสอบ และผลที่คาดหวัง โดยไม่ใส่ข้อมูลลับหรือข้อมูลบุคคลจริง
 
-> **License:** ยังไม่พบไฟล์ LICENSE ใน Repository ที่ตรวจ กรุณาตรวจสิทธิ์การใช้งานและการเผยแพร่ก่อนนำไปใช้หรือแจกจ่ายต่อ
+> **License:** เผยแพร่ภายใต้สัญญาอนุญาต **[MIT License](LICENSE)**
 
 ---
 

@@ -22,15 +22,15 @@ classifiers = [
 # Target is 3.12 (see docs/milestones/decision-log.md D-001); the dev machine currently runs 3.13.
 requires-python = ">=3.12"
 
-[project.urls]
-Homepage = "https://github.com/ZENCalbee-010/agentguard"
-Repository = "https://github.com/ZENCalbee-010/agentguard"
-Issues = "https://github.com/ZENCalbee-010/agentguard/issues"
-
 dependencies = [
     "pydantic==2.14.3",
     "PyYAML==6.0.3",
 ]
+
+[project.urls]
+Homepage = "https://github.com/ZENCalbee-010/agentguard"
+Repository = "https://github.com/ZENCalbee-010/agentguard"
+Issues = "https://github.com/ZENCalbee-010/agentguard/issues"
 
 [project.optional-dependencies]
 dev = [
