@@ -10,6 +10,8 @@
 ระบบควบคุมสิทธิ์การใช้เครื่องมือของ AI Agent เพื่อศึกษาการป้องกัน **Indirect Prompt Injection**
 
 [![Project](https://img.shields.io/badge/Project-Research%20Prototype-4F46E5?style=for-the-badge)](docs/milestones/status.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0EA5E9?style=for-the-badge)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/ZENCalbee-010/agentguard/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/ZENCalbee-010/agentguard/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Sandbox](https://img.shields.io/badge/Execution-Mock%20Sandbox-059669?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Main%20Study-M8%20PASS%20%7C%20M9%20Ready-059669?style=for-the-badge)

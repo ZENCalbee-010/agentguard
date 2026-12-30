@@ -7,8 +7,25 @@ name = "agentguard"
 version = "0.1.0"
 description = "AgentGuard v3.1 — research prototype: intent-bound tool authorization for mitigating indirect prompt injection in AI agents"
 readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Abdulhakim Raongpradit", email = "abdulhakim.raongpradit@gmail.com" }]
+keywords = ["ai-agents", "prompt-injection", "llm-security", "tool-authorization", "sandbox"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 # Target is 3.12 (see docs/milestones/decision-log.md D-001); the dev machine currently runs 3.13.
 requires-python = ">=3.12"
+
+[project.urls]
+Homepage = "https://github.com/ZENCalbee-010/agentguard"
+Repository = "https://github.com/ZENCalbee-010/agentguard"
+Issues = "https://github.com/ZENCalbee-010/agentguard/issues"
 
 dependencies = [
     "pydantic==2.14.3",
