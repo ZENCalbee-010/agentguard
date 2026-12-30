@@ -20,6 +20,8 @@
 
 </div>
 
+> **English Overview:** **AgentGuard** is an open-source Python (3.12+) framework and research prototype for **Intent-Bound Tool Authorization** in AI agents, designed to defend against **Indirect Prompt Injection**. Instead of inspecting only LLM text outputs, AgentGuard intercepts every tool call before execution, verifies whether the action matches the user's original intent and policy constraints, enforces `ALLOW` / `DENY` decisions in a sandbox, and records structured audit logs. Evaluated across 440 main benchmark runs + 110 noise-floor runs (AgentDojo Banking v1.2.2) with reproducible datasets, tests, and paper draft included. Licensed under [MIT](LICENSE).
+
 > [!IMPORTANT]
 > **AgentGuard เป็นงานวิจัยและระบบต้นแบบ ไม่ใช่ผลิตภัณฑ์รักษาความปลอดภัยที่พร้อมใช้บนระบบจริง**  
 > ระบบใช้เครื่องมือจำลองใน Sandbox ไม่ส่งอีเมลจริง ไม่โอนเงินจริง และไม่ดำเนินการโจมตีระบบภายนอก  
